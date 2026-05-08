@@ -1,0 +1,140 @@
+/* Fork button row appended to each AI turn */
+.llmfork-btn-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+/* Plain fork button */
+.llmfork-fork-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  font-size: 12px;
+  color: #8a8a8a;
+  background: transparent;
+  border: 1px solid #d0d0d0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+  font-family: inherit;
+}
+
+.llmfork-fork-btn:hover {
+  color: #444;
+  border-color: #aaa;
+  background: #f5f5f5;
+}
+
+/* Badge icon shown after a fork is created */
+.llmfork-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  font-size: 12px;
+  color: #fff;
+  background: linear-gradient(135deg, #3b82f6, #10b981);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.15s;
+}
+
+.llmfork-badge:hover {
+  opacity: 0.85;
+}
+
+/* Popover shown after clicking Fork */
+#llmfork-popover {
+  position: absolute;
+  z-index: 99999;
+  background: #fff;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.llmfork-pop-title {
+  color: #444;
+  font-weight: 500;
+}
+
+#llmfork-open-btn {
+  padding: 4px 12px;
+  background: linear-gradient(135deg, #3b82f6, #10b981);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: inherit;
+  font-weight: 500;
+}
+
+#llmfork-open-btn:hover {
+  opacity: 0.9;
+}
+
+#llmfork-cancel-btn {
+  padding: 4px 10px;
+  background: transparent;
+  color: #888;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: inherit;
+}
+
+#llmfork-cancel-btn:hover {
+  background: #f5f5f5;
+}
+
+/* Multi-fork dropdown */
+.llmfork-dropdown {
+  position: absolute;
+  z-index: 99999;
+  background: #fff;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  overflow: hidden;
+  min-width: 200px;
+  max-width: 320px;
+}
+
+.llmfork-dropdown-item {
+  display: block;
+  width: 100%;
+  padding: 8px 14px;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: inherit;
+  color: #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.llmfork-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.llmfork-dropdown-item:hover {
+  background: #f5f7ff;
+}
